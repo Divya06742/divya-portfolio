@@ -46,7 +46,7 @@ const skillGroups = [
   {
     title: "AI Technologies",
     icon: Cpu,
-    skills: ["Ollama", "ChromaDB"],
+    skills: ["Ollama", "Hugging Face"],
     color: "#29A9E8",
   },
   {
